@@ -1,0 +1,6 @@
+{
+  "name": "Eddie's Kitchen — Authentic Nigerian Food in Leicester",
+  "description": "Order authentic Nigerian dishes from Eddie's Kitchen in Leicester. Fresh Jollof Rice, Egusi Soup, Asun Peppered Meat, Moi Moi, and more via WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
